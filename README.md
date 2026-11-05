@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0542-01-matrix](https://github.com/parteek1809/dsa-question/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/parteek1809/dsa-question/tree/master/0733-flood-fill) |
 | [0739-daily-temperatures](https://github.com/parteek1809/dsa-question/tree/master/0739-daily-temperatures) |
+| [0930-binary-subarrays-with-sum](https://github.com/parteek1809/dsa-question/tree/master/0930-binary-subarrays-with-sum) |
 | [0994-rotting-oranges](https://github.com/parteek1809/dsa-question/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/parteek1809/dsa-question/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/parteek1809/dsa-question/tree/master/1091-shortest-path-in-binary-matrix) |
@@ -109,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0127-word-ladder](https://github.com/parteek1809/dsa-question/tree/master/0127-word-ladder) |
 | [0141-linked-list-cycle](https://github.com/parteek1809/dsa-question/tree/master/0141-linked-list-cycle) |
 | [0496-next-greater-element-i](https://github.com/parteek1809/dsa-question/tree/master/0496-next-greater-element-i) |
+| [0930-binary-subarrays-with-sum](https://github.com/parteek1809/dsa-question/tree/master/0930-binary-subarrays-with-sum) |
 ## String
 |  |
 | ------- |
@@ -168,4 +170,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/parteek1809/dsa-question/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
+## Sliding Window
+|  |
+| ------- |
+| [0930-binary-subarrays-with-sum](https://github.com/parteek1809/dsa-question/tree/master/0930-binary-subarrays-with-sum) |
+## Prefix Sum
+|  |
+| ------- |
+| [0930-binary-subarrays-with-sum](https://github.com/parteek1809/dsa-question/tree/master/0930-binary-subarrays-with-sum) |
 <!---LeetCode Topics End-->
