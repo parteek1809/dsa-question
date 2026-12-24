@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/parteek1809/dsa-question/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/parteek1809/dsa-question/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0416-partition-equal-subset-sum](https://github.com/parteek1809/dsa-question/tree/master/0416-partition-equal-subset-sum) |
+| [0509-fibonacci-number](https://github.com/parteek1809/dsa-question/tree/master/0509-fibonacci-number) |
 | [0542-01-matrix](https://github.com/parteek1809/dsa-question/tree/master/0542-01-matrix) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/parteek1809/dsa-question/tree/master/0787-cheapest-flights-within-k-stops) |
 ## Union-Find
@@ -134,10 +135,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/parteek1809/dsa-question/tree/master/0070-climbing-stairs) |
+| [0509-fibonacci-number](https://github.com/parteek1809/dsa-question/tree/master/0509-fibonacci-number) |
 ## Memoization
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/parteek1809/dsa-question/tree/master/0070-climbing-stairs) |
+| [0509-fibonacci-number](https://github.com/parteek1809/dsa-question/tree/master/0509-fibonacci-number) |
 ## Linked List
 |  |
 | ------- |
@@ -178,4 +181,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0930-binary-subarrays-with-sum](https://github.com/parteek1809/dsa-question/tree/master/0930-binary-subarrays-with-sum) |
+## Recursion
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/parteek1809/dsa-question/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
