@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/parteek1809/dsa-question/tree/master/0509-fibonacci-number) |
 | [0542-01-matrix](https://github.com/parteek1809/dsa-question/tree/master/0542-01-matrix) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/parteek1809/dsa-question/tree/master/0787-cheapest-flights-within-k-stops) |
+| [1137-n-th-tribonacci-number](https://github.com/parteek1809/dsa-question/tree/master/1137-n-th-tribonacci-number) |
 ## Union-Find
 |  |
 | ------- |
@@ -136,11 +137,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0070-climbing-stairs](https://github.com/parteek1809/dsa-question/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/parteek1809/dsa-question/tree/master/0509-fibonacci-number) |
+| [1137-n-th-tribonacci-number](https://github.com/parteek1809/dsa-question/tree/master/1137-n-th-tribonacci-number) |
 ## Memoization
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/parteek1809/dsa-question/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/parteek1809/dsa-question/tree/master/0509-fibonacci-number) |
+| [1137-n-th-tribonacci-number](https://github.com/parteek1809/dsa-question/tree/master/1137-n-th-tribonacci-number) |
 ## Linked List
 |  |
 | ------- |
