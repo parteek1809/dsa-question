@@ -117,10 +117,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/parteek1809/dsa-question/tree/master/0141-linked-list-cycle) |
 | [0496-next-greater-element-i](https://github.com/parteek1809/dsa-question/tree/master/0496-next-greater-element-i) |
 | [0930-binary-subarrays-with-sum](https://github.com/parteek1809/dsa-question/tree/master/0930-binary-subarrays-with-sum) |
+| [1763-longest-nice-substring](https://github.com/parteek1809/dsa-question/tree/master/1763-longest-nice-substring) |
 ## String
 |  |
 | ------- |
 | [0127-word-ladder](https://github.com/parteek1809/dsa-question/tree/master/0127-word-ladder) |
+| [1763-longest-nice-substring](https://github.com/parteek1809/dsa-question/tree/master/1763-longest-nice-substring) |
 ## Binary Search
 |  |
 | ------- |
@@ -190,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0930-binary-subarrays-with-sum](https://github.com/parteek1809/dsa-question/tree/master/0930-binary-subarrays-with-sum) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/parteek1809/dsa-question/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/parteek1809/dsa-question/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
+| [1763-longest-nice-substring](https://github.com/parteek1809/dsa-question/tree/master/1763-longest-nice-substring) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -204,4 +207,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/parteek1809/dsa-question/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
+| [1763-longest-nice-substring](https://github.com/parteek1809/dsa-question/tree/master/1763-longest-nice-substring) |
+## Divide and Conquer
+|  |
+| ------- |
+| [1763-longest-nice-substring](https://github.com/parteek1809/dsa-question/tree/master/1763-longest-nice-substring) |
 <!---LeetCode Topics End-->
